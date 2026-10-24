@@ -119,7 +119,7 @@ function Index() {
     <div className="bg-background text-foreground">
       {/* Header — no contact details here */}
       <header className="absolute inset-x-0 top-0 z-30">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-5 sm:px-6 sm:py-6">
           <a href="#top" className="font-display text-2xl tracking-wide text-secondary-foreground">
             Golden <span className="text-primary">Blu</span>
           </a>
@@ -154,7 +154,7 @@ function Index() {
       </header>
 
       {/* Hero */}
-      <section id="top" className="relative flex min-h-[92vh] items-center overflow-hidden">
+      <section id="top" className="relative flex min-h-[92svh] items-center overflow-hidden">
         <img
           src={hero}
           alt="Golden Blu Hotel at dusk"
@@ -166,7 +166,7 @@ function Index() {
         <div className="relative mx-auto w-full max-w-7xl px-6 pt-24">
           <div className="max-w-2xl">
             <p className="mb-6 text-xs uppercase tracking-[0.35em] text-primary">Ndola · Zambia</p>
-            <h1 className="text-5xl leading-[1.05] text-secondary-foreground sm:text-6xl lg:text-7xl">
+            <h1 className="text-4xl leading-[1.05] text-secondary-foreground sm:text-6xl lg:text-7xl">
               Golden Blu Hotel
             </h1>
             <p className="mt-6 max-w-lg font-display text-xl italic text-secondary-foreground/85 sm:text-2xl">
@@ -174,7 +174,7 @@ function Index() {
             </p>
             <a
               href="#contact"
-              className="mt-10 inline-block rounded-sm bg-primary px-8 py-4 text-sm font-medium uppercase tracking-[0.2em] text-primary-foreground shadow-lg transition-all hover:-translate-y-0.5 hover:brightness-110"
+              className="mt-10 inline-block w-full rounded-full bg-primary px-8 py-4 text-center text-sm font-medium uppercase tracking-[0.2em] text-primary-foreground shadow-lg transition-all hover:-translate-y-0.5 hover:brightness-110 sm:w-auto"
             >
               Check Availability
             </a>
@@ -303,7 +303,7 @@ function Index() {
             <Eyebrow>Gallery</Eyebrow>
             <h2 className="text-4xl md:text-5xl">A glimpse of Golden Blu</h2>
           </div>
-          <div className="mt-16 grid auto-rows-[220px] grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-4">
+          <div className="mt-16 grid auto-rows-[170px] grid-cols-1 gap-4 sm:auto-rows-[220px] sm:grid-cols-2 md:grid-cols-4">
             {gallery.map((g) => (
               <figure key={g.alt} className={`group overflow-hidden rounded-sm ${g.cls}`}>
                 <img
@@ -383,12 +383,12 @@ function Index() {
             </div>
             <a
               href={PHONE_HREF}
-              className="mt-10 inline-flex items-center gap-2 rounded-sm bg-secondary px-7 py-4 text-sm uppercase tracking-[0.2em] text-secondary-foreground transition-all hover:-translate-y-0.5"
+              className="mt-10 inline-flex w-full items-center justify-center gap-2 rounded-full bg-secondary px-7 py-4 text-sm uppercase tracking-[0.2em] text-secondary-foreground transition-all hover:-translate-y-0.5 sm:w-auto"
             >
               <Phone className="h-4 w-4" /> Call now
             </a>
           </div>
-          <form onSubmit={onSubmit} className="rounded-sm border border-border bg-card p-8 md:col-span-3 md:p-10">
+          <form onSubmit={onSubmit} className="rounded-sm border border-border bg-card p-6 sm:p-8 md:col-span-3 md:p-10">
             <h3 className="text-2xl">Booking inquiry</h3>
             <div className="mt-6 grid gap-5 sm:grid-cols-2">
               {[
@@ -429,7 +429,7 @@ function Index() {
             </div>
             <button
               type="submit"
-              className="mt-6 w-full rounded-sm bg-primary px-8 py-4 text-sm font-medium uppercase tracking-[0.2em] text-primary-foreground transition-all hover:brightness-110"
+              className="mt-6 w-full rounded-full bg-primary px-8 py-4 text-sm font-medium uppercase tracking-[0.2em] text-primary-foreground transition-all hover:brightness-110"
             >
               Send inquiry
             </button>
